@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Dragon Bot Dev 👋
 
-<!--
-**dragonbotdevofficials/dragonbotdevofficials** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Python Developer focused on building Telegram bots, automation tools, API integrations, and custom software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* Python
+* Telegram Bot Development
+* API Integration
+* Automation
+* FastAPI
+* Flask
+* Web Scraping
+* JSON Processing
+
+## Featured Projects
+
+### Telegram RPG Bot
+
+A feature-rich Telegram RPG game bot featuring combat, inventory management, character progression, quests, and interactive gameplay systems.
+
+### Python API Integration Demo
+
+A Python project demonstrating API integrations, JSON processing, authentication concepts, and automation workflows.
+
+## Current Focus
+
+* Python Automation
+* API Integrations
+* Telegram Bot Development
+* Building freelance-ready software projects
+
+## GitHub Stats
+
+Continuously building projects and expanding my Python development portfolio.
+
+## Connect
+
+Open to freelance opportunities, collaborations, and automation projects.
