@@ -5,12 +5,6 @@
 Building AI-powered automation solutions using Python, FastAPI & Generative AI.
 </p>
 
-# 👋 Hi, I'm Fuzail Ashraf
-
-### Founder @ DragonBot AI | AI Automation Developer
-
-I build AI-powered automation solutions that help businesses save time, reduce manual work, and improve productivity.
-
 ---
 
 ## 🚀 About Me
