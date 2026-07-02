@@ -2,6 +2,19 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dragonbotdevofficials&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
+<p align="center">
+
+<a href="https://github.com/dragonbotdevofficials">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+
+</a>
+
+<a href="https://www.linkedin.com/in/fuzail-ashraf/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+
+</a>
+
+</p>
 <h3 align="center">Founder @ DragonBot AI | AI Automation Developer</h3>
 
 <p align="center">
@@ -72,10 +85,6 @@ I'm open to:
 
 ---
 
-⭐ **Building AI that solves real business problems.**
-
----
-
 # 📊 GitHub Statistics
 
 <p align="center">
@@ -89,6 +98,10 @@ I'm open to:
 <p align="center">
 
 <img src="https://streak-stats.demolab.com?user=dragonbotdevofficials&theme=tokyonight&hide_border=true"/>
+
+---
+
+> **Building AI that solves real business problems.**
 
 </p>
 
