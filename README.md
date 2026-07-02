@@ -1,41 +1,64 @@
-# Hi, I'm Dragon Bot Dev 👋
+# 👋 Hi, I'm Fuzail Ashraf
 
-## About Me
+### Founder @ DragonBot AI | AI Automation Developer
 
-I'm a Python Developer focused on building Telegram bots, automation tools, API integrations, and custom software solutions.
+I build AI-powered automation solutions that help businesses save time, reduce manual work, and improve productivity.
 
-## Skills
+---
 
-* Python
-* Telegram Bot Development
-* API Integration
-* Automation
-* FastAPI
-* Flask
-* Web Scraping
-* JSON Processing
+## 🚀 About Me
 
-## Featured Projects
+- 🔹 Founder of **DragonBot AI**
+- 🔹 AI Automation Developer
+- 🔹 Backend Developer (Python & FastAPI)
+- 🔹 Passionate about Generative AI & Business Automation
+- 🔹 Building practical AI products for real businesses
 
-### Telegram RPG Bot
+---
 
-A feature-rich Telegram RPG game bot featuring combat, inventory management, character progression, quests, and interactive gameplay systems.
+## 🛠 Tech Stack
 
-### Python API Integration Demo
+- 🐍 Python
+- ⚡ FastAPI
+- 🤖 Generative AI
+- 🗄 SQLAlchemy
+- 🌐 REST APIs
+- 🔗 Git & GitHub
 
-A Python project demonstrating API integrations, JSON processing, authentication concepts, and automation workflows.
+---
 
-## Current Focus
+## ⭐ Featured Projects
 
-* Python Automation
-* API Integrations
-* Telegram Bot Development
-* Building freelance-ready software projects
+### 📄 AI Resume Analyzer
+An AI-powered Resume Analyzer that evaluates resumes, improves ATS compatibility, and provides intelligent resume suggestions.
 
-## GitHub Stats
+### 🤖 AI Customer Support Chatbot
+An AI chatbot built to automate customer support using Generative AI and FastAPI.
 
-Continuously building projects and expanding my Python development portfolio.
+### 🎮 Telegram RPG Bot
+A feature-rich Telegram RPG game bot with quests, battles, inventory management, and character progression.
 
-## Connect
+---
 
-Open to freelance opportunities, collaborations, and automation projects.
+## 🎯 Current Focus
+
+- AI Automation
+- Business AI Solutions
+- FastAPI APIs
+- Python Backend Development
+- WhatsApp AI Assistant (In Progress)
+
+---
+
+## 📫 Let's Connect
+
+I'm open to:
+
+- Freelance Projects
+- AI Automation Solutions
+- Business Software Development
+- Long-term Collaborations
+
+---
+
+⭐ **Building AI that solves real business problems.**
