@@ -1,3 +1,10 @@
+<h1 align="center">Hi 👋, I'm Fuzail Ashraf</h1>
+<h3 align="center">Founder @ DragonBot AI | AI Automation Developer</h3>
+
+<p align="center">
+Building AI-powered automation solutions using Python, FastAPI & Generative AI.
+</p>
+
 # 👋 Hi, I'm Fuzail Ashraf
 
 ### Founder @ DragonBot AI | AI Automation Developer
@@ -17,13 +24,21 @@ I build AI-powered automation solutions that help businesses save time, reduce m
 ---
 
 ## 🛠 Tech Stack
+<p>
 
-- 🐍 Python
-- ⚡ FastAPI
-- 🤖 Generative AI
-- 🗄 SQLAlchemy
-- 🌐 REST APIs
-- 🔗 Git & GitHub
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Generative_AI-6A1B9A?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Git-GitHub-black?style=for-the-badge&logo=github"/>
+
+</p>
 
 ---
 
@@ -42,12 +57,11 @@ A feature-rich Telegram RPG game bot with quests, battles, inventory management,
 
 ## 🎯 Current Focus
 
-- AI Automation
-- Business AI Solutions
-- FastAPI APIs
-- Python Backend Development
-- WhatsApp AI Assistant (In Progress)
-
+- 🚀 Building DragonBot AI
+- 🤖 WhatsApp AI Assistant (In Progress)
+- ⚡ AI Business Automation
+- 🐍 Python & FastAPI Development
+- 💼 Freelance AI Solutions
 ---
 
 ## 📫 Let's Connect
